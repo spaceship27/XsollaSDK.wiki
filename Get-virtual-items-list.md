@@ -1,7 +1,13 @@
 ```gdscript
-XsollaSDK.get_virtual_items(project_id)
+XsollaSDK.get_virtual_items(project_id : int, limit : int = 50, offset : int = 0, locale : String = "en", show_inactive_time_limited_items : int = 0)
 ```
 
 **Parameters**
 
 - `project_id` Project ID
+
+> [!Note]
+> The following parameters are not required in any way
+
+- `limit` Limit for the number of elements on the page
+- `offset` Number of the element from which the list is generated (the count starts from 0)
