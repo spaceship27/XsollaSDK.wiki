@@ -4,13 +4,8 @@ XsollaSDK.get_virtual_items(project_id : int, limit : int = 50, offset : int = 0
 
 **Parameters**
 
-`project_id` You can find this parameter in your Publisher Account next to the name of the project
+- `project_id` <span style="color: 'red';">*</span> You can find this parameter in your Publisher Account next to the name of the project
 
-> [!Note]
-> The following parameters are not required in any way
+- `limit` Limit for the number of elements on the page
 
-`limit` Limit for the number of elements on the page
-
-`offset` Number of the element from which the list is generated
-
-> The count starts from 0
+- `offset` Number of the element from which the list is generated
