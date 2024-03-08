@@ -1,1 +1,1 @@
-[Source](https://developers.xsolla.com/api/) - Made with ❤️ by Spaceship
+[Source](https://developers.xsolla.com/api/) Made with ❤️ by Spaceship
