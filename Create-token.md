@@ -1,4 +1,4 @@
-#2
+Issue #2
 
 ```gdscript
 $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
