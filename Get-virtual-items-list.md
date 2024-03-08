@@ -1,5 +1,5 @@
 ```gdscript
-$XsollaSDK.get_virtual_items(project_id : int, limit : int = 50, offset : int = 0, locale : String = "en", show_inactive_time_limited_items : int = 0)
+$XsollaSDK.get_virtual_items_list(project_id : int, limit : int = 50, offset : int = 0, locale : String = "en", show_inactive_time_limited_items : int = 0)
 ```
 
 **Parameters**
