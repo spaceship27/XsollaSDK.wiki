@@ -1,3 +1,5 @@
+Coming Soon
+
 ```gdscript
 $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 ```
