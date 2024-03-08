@@ -14,4 +14,4 @@ $XsollaSDK.get_list_of_catalog_filter_rules(project_id, limit : int = 50, offset
 
   - The count starts from 0
 
-- `is_enabled` Filter elements by the `is_enabled` flag.
+- `is_enabled` Filter elements by the `is_enabled` flag
