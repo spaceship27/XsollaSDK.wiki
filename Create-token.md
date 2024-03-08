@@ -4,12 +4,14 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 
 **Parameters**
 
-- `merchant_id` Merchant ID
+- `merchant_id` `*` Merchant ID
 
-- `user_id` User ID
+- `user_id` `*` User ID
 
-- `project_id` You can find this parameter in your Publisher Account next to the name of the project
+- `project_id` `*` You can find this parameter in your Publisher Account next to the name of the project
 
-- `email` User email
+- `email` `*` User email
 
   - Must be valid according to the RFC 822 protocol
+
+`*` Required
