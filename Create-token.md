@@ -10,4 +10,6 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 
 - `project_id`
 
-- `email`
+- `email` User email
+
+  - Must be valid according to the RFC 822 protocol
