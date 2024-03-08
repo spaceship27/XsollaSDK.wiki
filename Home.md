@@ -1,1 +1,1 @@
-Welcome to the xsolla_sdk wiki!
+Welcome to the Xsolla SDK wiki!
