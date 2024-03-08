@@ -1,4 +1,4 @@
-https://github.com/godot279/xsolla_sdk/issues/2
+#2
 
 ```gdscript
 $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
