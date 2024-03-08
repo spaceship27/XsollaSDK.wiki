@@ -8,7 +8,7 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 
 - `user_id` User ID
 
-- `project_id`
+- `project_id` You can find this parameter in your Publisher Account next to the name of the project
 
 - `email` User email
 
