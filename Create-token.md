@@ -19,6 +19,6 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 `api_key` `*` You need to initialize this variable with a value once per scene in a safe file directory
 
 > [!Caution]
-> Please use temporary API keys to reduce the risk of unwanted data access
+> Please use temporary API keys to reduce the risk of exploits
 
 `*` Required
