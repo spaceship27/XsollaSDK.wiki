@@ -16,7 +16,7 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 
   - Must be valid according to the RFC 822 protocol
 
-`api_key` `*` You need to initialize this variable once
+`api_key` `*` Define this variable using `$XsollaSDK.set_api_key(api2_key : String)`
 
 > [!Caution]
 > Please use temporary API keys to reduce the risk of exploits
