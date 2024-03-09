@@ -16,4 +16,6 @@ $XsollaSDK.create_token(merchant_id, user_id, project_id, email)
 
   - Must be valid according to the RFC 822 protocol
 
+`api_key` `*` Set the variable once in your code in a safe place
+
 `*` Required
