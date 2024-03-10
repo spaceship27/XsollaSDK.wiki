@@ -1,7 +1,7 @@
 Issue `#2`
 
 ```gdscript
-$XsollaSDK.create_token(merchant_id, user_id, project_id, email)
+$XsollaSDK.create_token(merchant_id : int, user_id : String, project_id : int, email : String)
 ```
 
 **Parameters**
